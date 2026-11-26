@@ -1,0 +1,496 @@
+{
+  "pubs": {
+    "extension": "Pubs",
+    "fichiers": [
+      "easylist.txt"
+    ],
+    "lignes lues": 78466,
+    "règles produites": 59906,
+    "dont CSS": 5789,
+    "ignorées": 631,
+    "motifs": {
+      "ignorée : règle #?# (script ou CSS injecté)": 292,
+      "ignorée : domaines tous non pris en charge": 242,
+      "ignorée : CSS injecté (sélecteur {style})": 40,
+      "ignorée : regex non prise en charge (|, {n}, \\d…)": 20,
+      "ignorée : $generichide sur un motif complexe": 13,
+      "ignorée : option $rewrite": 7,
+      "ignorée : sélecteur procédural (:has-text, :-abp-…)": 6,
+      "ignorée : option $csp": 4,
+      "ignorée : sélecteur refusé par WebKit": 4,
+      "ignorée : type $object / $webrtc sans équivalent": 2,
+      "ignorée : domaine mal formé": 1
+    },
+    "autres": {
+      "domaines retirés (joker google.*, regex…)": 340
+    },
+    "taille JSON (Ko)": 6923
+  },
+  "genes": {
+    "extension": "Pubs",
+    "fichiers": [
+      "fanboy-annoyance.txt"
+    ],
+    "lignes lues": 10230,
+    "règles produites": 6082,
+    "dont CSS": 4414,
+    "ignorées": 305,
+    "motifs": {
+      "ignorée : règle #?# (script ou CSS injecté)": 293,
+      "ignorée : domaines tous non pris en charge": 11,
+      "ignorée : CSS injecté (sélecteur {style})": 1
+    },
+    "autres": {
+      "domaines retirés (joker google.*, regex…)": 15,
+      "doublons retirés": 83
+    },
+    "taille JSON (Ko)": 966
+  },
+  "reseaux": {
+    "extension": "Pubs",
+    "fichiers": [
+      "fanboy-social.txt"
+    ],
+    "lignes lues": 13931,
+    "règles produites": 3750,
+    "dont CSS": 2685,
+    "ignorées": 52,
+    "motifs": {
+      "ignorée : règle #?# (script ou CSS injecté)": 50,
+      "ignorée : domaines tous non pris en charge": 2
+    },
+    "autres": {
+      "domaines retirés (joker google.*, regex…)": 2
+    },
+    "taille JSON (Ko)": 769
+  },
+  "pubs-fr": {
+    "extension": "Pubs",
+    "fichiers": [
+      "liste_fr.txt"
+    ],
+    "lignes lues": 14400,
+    "règles produites": 12314,
+    "dont CSS": 953,
+    "ignorées": 137,
+    "motifs": {
+      "ignorée : règle #?# (script ou CSS injecté)": 115,
+      "ignorée : option $csp": 6,
+      "ignorée : option $rewrite": 6,
+      "ignorée : type $object / $webrtc sans équivalent": 3,
+      "ignorée : domaines tous non pris en charge": 3,
+      "ignorée : regex non prise en charge (|, {n}, \\d…)": 2,
+      "ignorée : CSS injecté (sélecteur {style})": 2
+    },
+    "autres": {
+      "domaines retirés (joker google.*, regex…)": 11,
+      "doublons retirés": 1
+    },
+    "taille JSON (Ko)": 1512
+  },
+  "pubs-de": {
+    "extension": "Pubs",
+    "fichiers": [
+      "de_easylistgermany.txt"
+    ],
+    "lignes lues": 6047,
+    "règles produites": 3980,
+    "dont CSS": 1568,
+    "ignorées": 182,
+    "motifs": {
+      "ignorée : règle #?# (script ou CSS injecté)": 127,
+      "ignorée : domaines tous non pris en charge": 32,
+      "ignorée : CSS injecté (sélecteur {style})": 6,
+      "ignorée : regex non prise en charge (|, {n}, \\d…)": 5,
+      "ignorée : option $rewrite": 4,
+      "ignorée : option $genericblock": 2,
+      "ignorée : sélecteur refusé par WebKit": 2,
+      "ignorée : option $csp": 1,
+      "ignorée : sélecteur procédural (:has-text, :-abp-…)": 1,
+      "ignorée : $generichide sur un motif complexe": 1,
+      "ignorée : exception $document trop complexe": 1
+    },
+    "autres": {
+      "domaines retirés (joker google.*, regex…)": 43
+    },
+    "taille JSON (Ko)": 598
+  },
+  "pubs-it": {
+    "extension": "Pubs",
+    "fichiers": [
+      "it_easylistitaly.txt"
+    ],
+    "lignes lues": 4212,
+    "règles produites": 2914,
+    "dont CSS": 1672,
+    "ignorées": 29,
+    "motifs": {
+      "ignorée : règle #?# (script ou CSS injecté)": 26,
+      "ignorée : regex non prise en charge (|, {n}, \\d…)": 3
+    },
+    "autres": {},
+    "taille JSON (Ko)": 443
+  },
+  "pubs-es": {
+    "extension": "Pubs",
+    "fichiers": [
+      "es_easylistspanish.txt"
+    ],
+    "lignes lues": 2657,
+    "règles produites": 1720,
+    "dont CSS": 1025,
+    "ignorées": 44,
+    "motifs": {
+      "ignorée : règle #?# (script ou CSS injecté)": 28,
+      "ignorée : regex non prise en charge (|, {n}, \\d…)": 8,
+      "ignorée : domaines tous non pris en charge": 6,
+      "ignorée : sélecteur procédural (:has-text, :-abp-…)": 2
+    },
+    "autres": {
+      "domaines retirés (joker google.*, regex…)": 6
+    },
+    "taille JSON (Ko)": 268
+  },
+  "pubs-pt": {
+    "extension": "Pubs",
+    "fichiers": [
+      "pt_easylistportuguese.txt"
+    ],
+    "lignes lues": 1687,
+    "règles produites": 962,
+    "dont CSS": 628,
+    "ignorées": 32,
+    "motifs": {
+      "ignorée : règle #?# (script ou CSS injecté)": 27,
+      "ignorée : regex non prise en charge (|, {n}, \\d…)": 4,
+      "ignorée : CSS injecté (sélecteur {style})": 1
+    },
+    "autres": {},
+    "taille JSON (Ko)": 148
+  },
+  "pubs-nl": {
+    "extension": "Pubs",
+    "fichiers": [
+      "nl_easylistdutch.txt"
+    ],
+    "lignes lues": 1533,
+    "règles produites": 1112,
+    "dont CSS": 608,
+    "ignorées": 39,
+    "motifs": {
+      "ignorée : règle #?# (script ou CSS injecté)": 34,
+      "ignorée : domaines tous non pris en charge": 2,
+      "ignorée : option $rewrite": 1,
+      "ignorée : regex non prise en charge (|, {n}, \\d…)": 1,
+      "ignorée : sélecteur procédural (:has-text, :-abp-…)": 1
+    },
+    "autres": {
+      "domaines retirés (joker google.*, regex…)": 2
+    },
+    "taille JSON (Ko)": 160
+  },
+  "pubs-pl": {
+    "extension": "Pubs",
+    "fichiers": [
+      "pl_easylistpolish.txt"
+    ],
+    "lignes lues": 3361,
+    "règles produites": 2440,
+    "dont CSS": 1602,
+    "ignorées": 13,
+    "motifs": {
+      "ignorée : règle #?# (script ou CSS injecté)": 11,
+      "ignorée : non-ASCII dans le motif": 1,
+      "ignorée : exception $document trop complexe": 1
+    },
+    "autres": {},
+    "taille JSON (Ko)": 444
+  },
+  "pubs-cs": {
+    "extension": "Pubs",
+    "fichiers": [
+      "cs_easylistczechslovak.txt"
+    ],
+    "lignes lues": 624,
+    "règles produites": 427,
+    "dont CSS": 174,
+    "ignorées": 20,
+    "motifs": {
+      "ignorée : règle #?# (script ou CSS injecté)": 17,
+      "ignorée : règle #$# (script ou CSS injecté)": 2,
+      "ignorée : sélecteur procédural (:has-text, :-abp-…)": 1
+    },
+    "autres": {
+      "!#include (liste d'un autre bloqueur)": 1
+    },
+    "taille JSON (Ko)": 58
+  },
+  "pubs-fi": {
+    "extension": "Pubs",
+    "fichiers": [
+      "fi_finland.txt"
+    ],
+    "lignes lues": 1176,
+    "règles produites": 611,
+    "dont CSS": 393,
+    "ignorées": 125,
+    "motifs": {
+      "ignorée : règle #?# (script ou CSS injecté)": 69,
+      "ignorée : CSS injecté (sélecteur {style})": 37,
+      "ignorée : option $rewrite": 7,
+      "bloc !#if (réservé à un autre bloqueur)": 4,
+      "ignorée : regex non prise en charge (|, {n}, \\d…)": 3,
+      "ignorée : exception $document trop complexe": 3,
+      "ignorée : sélecteur procédural (:has-text, :-abp-…)": 2
+    },
+    "autres": {
+      "!#include (liste d'un autre bloqueur)": 1
+    },
+    "taille JSON (Ko)": 110
+  },
+  "pubs-el": {
+    "extension": "Pubs",
+    "fichiers": [
+      "el_voidgr.txt"
+    ],
+    "lignes lues": 1267,
+    "règles produites": 676,
+    "dont CSS": 207,
+    "ignorées": 26,
+    "motifs": {
+      "ignorée : sélecteur procédural (:has-text, :-abp-…)": 9,
+      "ignorée : règle #?# (script ou CSS injecté)": 7,
+      "ignorée : scriptlet ##+js": 4,
+      "ignorée : type $object / $webrtc sans équivalent": 2,
+      "ignorée : règle #$# (script ou CSS injecté)": 2,
+      "ignorée : règle #$?# (script ou CSS injecté)": 1,
+      "ignorée : $generichide sur un motif complexe": 1
+    },
+    "autres": {},
+    "taille JSON (Ko)": 102
+  },
+  "pubs-hu": {
+    "extension": "Pubs",
+    "fichiers": [
+      "hu_hufilter_generic.txt"
+    ],
+    "lignes lues": 1423,
+    "règles produites": 621,
+    "dont CSS": 374,
+    "ignorées": 26,
+    "motifs": {
+      "ignorée : règle #?# (script ou CSS injecté)": 25,
+      "ignorée : regex non prise en charge (|, {n}, \\d…)": 1
+    },
+    "autres": {},
+    "taille JSON (Ko)": 98
+  },
+  "pubs-hi": {
+    "extension": "Pubs",
+    "fichiers": [
+      "hi_indianlist.txt"
+    ],
+    "lignes lues": 10741,
+    "règles produites": 9333,
+    "dont CSS": 3747,
+    "ignorées": 190,
+    "motifs": {
+      "ignorée : règle #?# (script ou CSS injecté)": 189,
+      "ignorée : sélecteur refusé par WebKit": 1
+    },
+    "autres": {},
+    "taille JSON (Ko)": 1459
+  },
+  "pubs-id": {
+    "extension": "Pubs",
+    "fichiers": [
+      "id_abpindo.txt"
+    ],
+    "lignes lues": 10373,
+    "règles produites": 5067,
+    "dont CSS": 627,
+    "ignorées": 256,
+    "motifs": {
+      "ignorée : domaines tous non pris en charge": 139,
+      "ignorée : scriptlet ##+js": 53,
+      "ignorée : sélecteur procédural (:has-text, :-abp-…)": 35,
+      "ignorée : option $rewrite": 11,
+      "ignorée : option $redirect": 7,
+      "ignorée : règle #?# (script ou CSS injecté)": 5,
+      "ignorée : sélecteur refusé par WebKit": 3,
+      "ignorée : regex non prise en charge (|, {n}, \\d…)": 1,
+      "ignorée : filtrage HTML ##^": 1,
+      "ignorée : $generichide sur un motif complexe": 1
+    },
+    "autres": {
+      "domaines retirés (joker google.*, regex…)": 288
+    },
+    "taille JSON (Ko)": 785
+  },
+  "pubs-ko": {
+    "extension": "Pubs",
+    "fichiers": [
+      "ko_youslist.txt",
+      "ko_koreanlist.txt"
+    ],
+    "lignes lues": 8971,
+    "règles produites": 4239,
+    "dont CSS": 1733,
+    "ignorées": 3,
+    "motifs": {
+      "ignorée : sélecteur procédural (:has-text, :-abp-…)": 2,
+      "ignorée : regex non prise en charge (|, {n}, \\d…)": 1
+    },
+    "autres": {
+      "doublons retirés": 2
+    },
+    "taille JSON (Ko)": 720
+  },
+  "pubs-ro": {
+    "extension": "Pubs",
+    "fichiers": [
+      "ro_road_light.txt",
+      "ro_rolist_zoso.txt"
+    ],
+    "lignes lues": 2500,
+    "règles produites": 1474,
+    "dont CSS": 626,
+    "ignorées": 92,
+    "motifs": {
+      "ignorée : sélecteur procédural (:has-text, :-abp-…)": 87,
+      "ignorée : sélecteur refusé par WebKit": 4,
+      "ignorée : regex non prise en charge (|, {n}, \\d…)": 1
+    },
+    "autres": {
+      "!#include (liste d'un autre bloqueur)": 1,
+      "doublons retirés": 27
+    },
+    "taille JSON (Ko)": 231
+  },
+  "pubs-ru": {
+    "extension": "Pubs",
+    "fichiers": [
+      "ru_advblock.txt"
+    ],
+    "lignes lues": 27419,
+    "règles produites": 21367,
+    "dont CSS": 5104,
+    "ignorées": 1449,
+    "motifs": {
+      "ignorée : règle #?# (script ou CSS injecté)": 995,
+      "bloc !#if (réservé à un autre bloqueur)": 219,
+      "ignorée : type $object / $webrtc sans équivalent": 116,
+      "ignorée : option $csp": 61,
+      "ignorée : $generichide sur un motif complexe": 30,
+      "ignorée : domaines tous non pris en charge": 18,
+      "ignorée : regex non prise en charge (|, {n}, \\d…)": 10
+    },
+    "autres": {
+      "domaines mixtes simplifiés (seuls les positifs gardés)": 33,
+      "domaines retirés (joker google.*, regex…)": 176
+    },
+    "taille JSON (Ko)": 2975
+  },
+  "pubs-th": {
+    "extension": "Pubs",
+    "fichiers": [
+      "th_easylistthailand.txt"
+    ],
+    "lignes lues": 1389,
+    "règles produites": 985,
+    "dont CSS": 196,
+    "ignorées": 6,
+    "motifs": {
+      "ignorée : règle #?# (script ou CSS injecté)": 2,
+      "ignorée : scriptlet ##+js": 2,
+      "ignorée : option $redirect": 2
+    },
+    "autres": {
+      "!#include (liste d'un autre bloqueur)": 1,
+      "domaines retirés (joker google.*, regex…)": 1
+    },
+    "taille JSON (Ko)": 118
+  },
+  "pubs-zh": {
+    "extension": "Pubs",
+    "fichiers": [
+      "zh_easylistchina.txt"
+    ],
+    "lignes lues": 17647,
+    "règles produites": 13989,
+    "dont CSS": 2054,
+    "ignorées": 182,
+    "motifs": {
+      "ignorée : règle #?# (script ou CSS injecté)": 142,
+      "ignorée : option $csp": 12,
+      "ignorée : option $rewrite": 9,
+      "ignorée : option $genericblock": 8,
+      "ignorée : type $object / $webrtc sans équivalent": 5,
+      "ignorée : $generichide sur un motif complexe": 4,
+      "ignorée : regex non prise en charge (|, {n}, \\d…)": 2
+    },
+    "autres": {
+      "domaines mixtes simplifiés (seuls les positifs gardés)": 5
+    },
+    "taille JSON (Ko)": 1690
+  },
+  "pubs-vi": {
+    "extension": "Pubs",
+    "fichiers": [
+      "vi_hostsvn_adservers.txt"
+    ],
+    "lignes lues": 857,
+    "règles produites": 857,
+    "dont CSS": 0,
+    "ignorées": 0,
+    "motifs": {},
+    "autres": {},
+    "taille JSON (Ko)": 87
+  },
+  "traqueurs": {
+    "extension": "Traqueurs",
+    "fichiers": [
+      "easyprivacy.txt"
+    ],
+    "lignes lues": 56839,
+    "règles produites": 59956,
+    "dont CSS": 1,
+    "ignorées": 80,
+    "motifs": {
+      "ignorée : scriptlet ##+js": 34,
+      "ignorée : option $redirect": 29,
+      "ignorée : regex non prise en charge (|, {n}, \\d…)": 7,
+      "ignorée : sélecteur procédural (:has-text, :-abp-…)": 4,
+      "ignorée : option $csp": 2,
+      "ignorée : option $rewrite": 1,
+      "ignorée : option $method": 1,
+      "ignorée : filtrage HTML ##^": 1,
+      "ignorée : option $redirect-rule": 1
+    },
+    "autres": {
+      "domaines retirés (joker google.*, regex…)": 5,
+      "doublons retirés": 6
+    },
+    "taille JSON (Ko)": 6751
+  },
+  "cookies": {
+    "extension": "Traqueurs",
+    "fichiers": [
+      "easylist-cookie.txt"
+    ],
+    "lignes lues": 25422,
+    "règles produites": 10433,
+    "dont CSS": 7341,
+    "ignorées": 118,
+    "motifs": {
+      "ignorée : règle #?# (script ou CSS injecté)": 56,
+      "bloc !#if (réservé à un autre bloqueur)": 43,
+      "ignorée : domaines tous non pris en charge": 19
+    },
+    "autres": {
+      "!#include (liste d'un autre bloqueur)": 1,
+      "domaines retirés (joker google.*, regex…)": 38
+    },
+    "taille JSON (Ko)": 1981
+  }
+}
